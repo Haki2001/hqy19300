@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>محل عمر عبد القادر - أجهزة منزلية</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap');
+
+        body {
+            margin: 0;
+            font-family: "Cairo", sans-serif;
+            background: #f8fafc;
+            color: #1e293b;
+            line-height: 1.6;
+        }
+
+        /* ===== Header (Attention) ===== */
+        header {
+            background: linear-gradient(135deg, #6366f1, #8b5cf6);
+            color: #fff;
+            text-align: center;
+            padding: 80px 20px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        header h1 {
+            font-size: 2.8rem;
+            margin-bottom: 10px;
+            animation: fadeInDown 1.2s ease-in-out;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            animation: fadeInUp 1.5s ease-in-out;
+        }
+
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-30px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* ===== Sections ===== */
+        .container {
+            max-width: 1200px;
+            margin: auto;
+            padding: 60px 20px;
+        }
+
+        .section-title {
+            font-size: 2rem;
+            text-align: center;
+            margin-bottom: 40px;
+            color: #6366f1;
+            position: relative;
+        }
+
+        .section-title::after {
+            content: "";
+            display: block;
+            width: 60px;
+            height: 3px;
+            background: #6366f1;
+            margin: 12px auto 0;
+            border-radius: 5px;
+        }
+
+        /* ===== Products Grid (Desire) ===== */
+        .products {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: #fff;
+            border-radius: 16px;
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+            overflow: hidden;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+        }
+
+        .card img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+        }
+
+        .card h3 {
+            padding: 20px;
+            font-size: 1.2rem;
+            color: #1e293b;
+            margin: 0;
+        }
+
+        /* ===== CTA (Action) ===== */
+        .cta {
+            text-align: center;
+            margin: 60px 0;
+        }
+
+        .cta a {
+            display: inline-block;
+            padding: 14px 32px;
+            background: #6366f1;
+            color: #fff;
+            text-decoration: none;
+            font-size: 1.1rem;
+            border-radius: 50px;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(99, 102, 241, 0.3);
+        }
+
+        .cta a:hover {
+            background: #8b5cf6;
+            box-shadow: 0 6px 20px rgba(139, 92, 246, 0.4);
+            transform: scale(1.05);
+        }
+
+        /* ===== Footer ===== */
+        footer {
+            background: #1e293b;
+            color: #cbd5e1;
+            padding: 30px 20px;
+            text-align: center;
+        }
+
+        footer p {
+            margin: 6px 0;
+        }
+
+        footer a {
+            color: #818cf8;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        footer a:hover {
+            color: #a78bfa;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Attention -->
+    <header>
+        <h1>محل عمر عبد القادر</h1>
+        <p>أجهزة منزلية حديثة ✨ جودة عالية بأسعار تنافسية</p>
+    </header>
+
+    <div class="container">
+        <!-- Interest -->
+        <section>
+            <h2 class="section-title">لماذا نحن الأفضل؟</h2>
+            <p style="text-align:center; font-size:1.15rem; max-width:850px; margin:auto; color:#475569;">
+                لأننا نوفر لك أحدث الأجهزة المنزلية الأصلية مع ضمان وخدمة ما بعد البيع.
+                موقعنا في ناحية الكوير – بجانب محل عمر سبورت.
+            </p>
+        </section>
+
+        <!-- Desire -->
+        <section>
+            <h2 class="section-title">منتجاتنا</h2>
+            <div class="products">
+                <div class="card">
+                    <img src="imge/thalaga.jpg" alt="ثلاجة">
+                    <h3>ثلاجات عصرية بتكنولوجيا التبريد الذكي</h3>
+                </div>
+                <div class="card">
+                    <img src="imge/gasala.jpg" alt="غسالة">
+                    <h3>غسالات أوتوماتيكية موفرة للطاقة</h3>
+                </div>
+                <div class="card">
+                    <img src="imge/miecro.jpg" alt="ميكروويف">
+                    <h3>أفران وميكروويف متعددة الاستخدامات</h3>
+                </div>
+            </div>
+        </section>
+
+        <!-- Action -->
+        <div class="cta">
+            <a href="tel:07729792815">📞 اتصل الآن: 07729792815</a>
+        </div>
+    </div>
+
+    <footer>
+        <p>📍 ناحية الكوير – بجانب محل عمر سبورت</p>
+        <p>👤 صاحب المحل: <strong>عمر عبد القادر</strong></p>
+        <p>📱 تابعنا على انستغرام: <a href="https://instagram.com/3mar.9.2" target="_blank">@3mar.9.2</a></p>
+    </footer>
+
+</body>
+
+</html>
